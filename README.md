@@ -1,3 +1,5 @@
+# Readme Needs Updating to SQL Version
+
 # Squad Makeup Analysis Scripts
 Python scripts for generating analysis images of squad make-ups (based on those done by The Athletic).
 
